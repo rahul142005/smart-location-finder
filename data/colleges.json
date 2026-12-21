@@ -1,0 +1,262 @@
+[
+  {
+    "Location_ID": "CU01",
+    "Location_Name": "Cochin University of Science and Technology (CUSAT)",
+    "Category": "Colleges and Universities",
+    "Type": "University",
+    "Full_Address": "University Road, South Kalamassery, Kochi, Ernakulam, Kerala 682022",
+    "City": "Kalamassery",
+    "Latitude": 10.0449079,
+    "Longitude": 76.3261437
+  },
+  {
+    "Location_ID": "CU02",
+    "Location_Name": "Maharaja's College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Park Avenue, Ernakulam South, Kochi, Ernakulam, Kerala 682011",
+    "City": "Ernakulam",
+    "Latitude": 9.9707664,
+    "Longitude": 76.2816662
+  },
+  {
+    "Location_ID": "CU03",
+    "Location_Name": "St. Teresa's College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Park Avenue, Shenoys, Ernakulam, Kochi, Kerala 682011",
+    "City": "Ernakulam",
+    "Latitude": 9.9754543,
+    "Longitude": 76.2790144
+  },
+  {
+    "Location_ID": "CU04",
+    "Location_Name": "Government Law College, Ernakulam",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Park Avenue, Boat Jetty, Ernakulam, Kochi, Kerala 682011",
+    "City": "Ernakulam",
+    "Latitude": 9.9746313,
+    "Longitude": 76.2794368
+  },
+  {
+    "Location_ID": "CU05",
+    "Location_Name": "Govt. Model Engineering College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Thrikkakara, Kochi, Ernakulam, Kerala 682021",
+    "City": "Thrikkakara",
+    "Latitude": 10.0284374,
+    "Longitude": 76.3288772
+  },
+  {
+    "Location_ID": "CU06",
+    "Location_Name": "Rajagiri School of Engineering & Technology",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Rajagiri Valley, Kakkanad, Kochi, Ernakulam, Kerala 682039",
+    "City": "Kakkanad",
+    "Latitude": 9.9931165,
+    "Longitude": 76.3580901
+  },
+  {
+    "Location_ID": "CU07",
+    "Location_Name": "St. Paul's College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Moolepadam Road, Pathadipalam, Kalamassery, Ernakulam, Kerala 683104",
+    "City": "Kalamassery",
+    "Latitude": 10.0521999,
+    "Longitude": 76.3286795
+  },
+  {
+    "Location_ID": "CU08",
+    "Location_Name": "Rajagiri College of Social Sciences",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Rajagiri P.O., Kalamassery, Ernakulam, Kerala 683104",
+    "City": "Kalamassery",
+    "Latitude": 10.0551129,
+    "Longitude": 76.317067
+  },
+  {
+    "Location_ID": "CU09",
+    "Location_Name": "Government Polytechnic College Kalamassery",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "HMT Road, Pathadipalam, Kalamassery, Ernakulam, Kerala 683104",
+    "City": "Kalamassery",
+    "Latitude": 10.0557716,
+    "Longitude": 76.3247132
+  },
+  {
+    "Location_ID": "CU10",
+    "Location_Name": "Xavier Institute of Management & Entrepreneurship",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "HMT Colony, Kangarappady, Kalamassery, Ernakulam, Kerala 683503",
+    "City": "Kalamassery",
+    "Latitude": 10.0549412,
+    "Longitude": 76.3483939
+  },
+  {
+    "Location_ID": "CU11",
+    "Location_Name": "The National University of Advanced Legal Studies (NUALS)",
+    "Category": "Colleges and Universities",
+    "Type": "University",
+    "Full_Address": "HMT Road, Kalamassery, Ernakulam, Kerala 683503",
+    "City": "Kalamassery",
+    "Latitude": 10.0596949,
+    "Longitude": 76.3600844
+  },
+  {
+    "Location_ID": "CU12",
+    "Location_Name": "Amrita Vishwa Vidyapeetham (Kochi Campus)",
+    "Category": "Colleges and Universities",
+    "Type": "University",
+    "Full_Address": "AIMS Ponekkara P.O., Edappally North, Kochi, Ernakulam, Kerala 682041",
+    "City": "Edappally",
+    "Latitude": 10.0461246,
+    "Longitude": 76.2955356
+  },
+  {
+    "Location_ID": "CU13",
+    "Location_Name": "Union Christian College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "UC College P.O., Aluva, Ernakulam, Kerala 683102",
+    "City": "Aluva",
+    "Latitude": 10.1262,
+    "Longitude": 76.334
+  },
+  {
+    "Location_ID": "CU14",
+    "Location_Name": "St. Xavier's College for Women, Aluva",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Old Military Road, Thottakkattukara, Aluva, Ernakulam, Kerala 683108",
+    "City": "Aluva",
+    "Latitude": 10.1123682,
+    "Longitude": 76.3591245
+  },
+  {
+    "Location_ID": "CU15",
+    "Location_Name": "Sree Sankaracharya University of Sanskrit",
+    "Category": "Colleges and Universities",
+    "Type": "University",
+    "Full_Address": "Kalady, Aluva, Ernakulam, Kerala 683574",
+    "City": "Kalady",
+    "Latitude": 10.1707459,
+    "Longitude": 76.439089
+  },
+  {
+    "Location_ID": "CU16",
+    "Location_Name": "Kerala University of Fisheries and Ocean Studies (KUFOS)",
+    "Category": "Colleges and Universities",
+    "Type": "University",
+    "Full_Address": "Panangad, Kumbalam, Kochi, Ernakulam, Kerala 682506",
+    "City": "Panangad",
+    "Latitude": 9.9104964,
+    "Longitude": 76.3172916
+  },
+  {
+    "Location_ID": "CU17",
+    "Location_Name": "Indian Maritime University, Kochi Campus",
+    "Category": "Colleges and Universities",
+    "Type": "University",
+    "Full_Address": "Willingdon Island, Kochi, Ernakulam, Kerala 682003",
+    "City": "Kochi",
+    "Latitude": 9.9296187,
+    "Longitude": 76.2875248
+  },
+  {
+    "Location_ID": "CU18",
+    "Location_Name": "NSS College for Women (Nair Service Society Women's College)",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Elamana Road, Eroor, Thrippunithura, Ernakulam, Kerala 682306",
+    "City": "Thrippunithura",
+    "Latitude": 9.9485577,
+    "Longitude": 76.3427088
+  },
+  {
+    "Location_ID": "CU19",
+    "Location_Name": "Vypin Government Arts and Science College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Karthedam, Elamkunnapuzha, Vypin, Ernakulam, Kerala 682503",
+    "City": "Vypin",
+    "Latitude": 10.0285694,
+    "Longitude": 76.2310137
+  },
+  {
+    "Location_ID": "CU20",
+    "Location_Name": "MES T.O. Abdulla Memorial College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "College Road, Chalakka, Kunnukara, Ernakulam, Kerala 683524",
+    "City": "Kunnukara",
+    "Latitude": 10.1490009,
+    "Longitude": 76.2894931
+  },
+  {
+    "Location_ID": "CU21",
+    "Location_Name": "Matha College of Technology",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Manakkapadi, Manjaly, North Paravur, Ernakulam, Kerala 683511",
+    "City": "North Paravur",
+    "Latitude": 10.1413743,
+    "Longitude": 76.272101
+  },
+  {
+    "Location_ID": "CU22",
+    "Location_Name": "St. Peter's College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Kolenchery - Ramamangalam Road, Kolenchery, Ernakulam, Kerala 682311",
+    "City": "Kolenchery",
+    "Latitude": 9.9778959,
+    "Longitude": 76.4721549
+  },
+  {
+    "Location_ID": "CU23",
+    "Location_Name": "Rajagiri Viswajyothi College of Arts & Applied Sciences",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Thoongali - Chooramudi Road, Kombanad, Perumbavoor, Ernakulam, Kerala 683546",
+    "City": "Perumbavoor",
+    "Latitude": 10.1555294,
+    "Longitude": 76.5402255
+  },
+  {
+    "Location_ID": "CU24",
+    "Location_Name": "Nirmala College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Nirmala College Road, Muvattupuzha, Ernakulam, Kerala 686661",
+    "City": "Muvattupuzha",
+    "Latitude": 9.977177,
+    "Longitude": 76.5945046
+  },
+  {
+    "Location_ID": "CU25",
+    "Location_Name": "Ilahia College of Arts and Science",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Paipra - Mulavoor Road, Pezhakkappilly, Muvattupuzha, Ernakulam, Kerala 686673",
+    "City": "Muvattupuzha",
+    "Latitude": 10.0255624,
+    "Longitude": 76.5679022
+  },
+  {
+    "Location_ID": "CU26",
+    "Location_Name": "T.M. Jacob Memorial Government College",
+    "Category": "Colleges and Universities",
+    "Type": "College",
+    "Full_Address": "Manimalakunnu, Koothattukulam, Ernakulam, Kerala 686662",
+    "City": "Koothattukulam",
+    "Latitude": 9.8895112,
+    "Longitude": 76.5650778
+  }
+]

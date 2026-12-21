@@ -9,10 +9,28 @@ from pathlib import Path
 
 import folium
 
+import math
+
 from .data import PROJECT_ROOT
 
 OUTPUT_DIR = PROJECT_ROOT / "output"
 TYPE_COLOURS = {"University": "red", "College": "blue"}
+
+
+def _view(points, width_px=800, height_px=480):
+    """Centre and zoom that fit all points.
+
+    Computed in Python instead of Leaflet's fitBounds(), because fitBounds()
+    gets the size wrong when a map is drawn inside a hidden Streamlit tab.
+    """
+    lats = [p[0] for p in points]
+    lons = [p[1] for p in points]
+    centre = [(min(lats) + max(lats)) / 2, (min(lons) + max(lons)) / 2]
+    span_lon = max(max(lons) - min(lons), 0.002) * 1.5
+    span_lat = max(max(lats) - min(lats), 0.002) * 1.5
+    zoom_x = math.log2(width_px * 360 / (256 * span_lon))
+    zoom_y = math.log2(height_px * 360 / (256 * span_lat / math.cos(math.radians(centre[0]))))
+    return centre, max(8, min(16, int(min(zoom_x, zoom_y))))
 
 
 def _popup_html(row, extra=""):
@@ -47,12 +65,10 @@ def _legend(fmap):
 
 def full_map(df, legend=True):
     """All locations. Red = university, blue = college."""
-    centre = [df["Latitude"].mean(), df["Longitude"].mean()]
-    fmap = folium.Map(location=centre, zoom_start=10, tiles="OpenStreetMap")
+    centre, zoom = _view(df[["Latitude", "Longitude"]].values.tolist())
+    fmap = folium.Map(location=centre, zoom_start=zoom, tiles="OpenStreetMap")
     for _, row in df.iterrows():
         _marker(row, TYPE_COLOURS.get(row["Type"], "gray")).add_to(fmap)
-    if len(df) > 1:
-        fmap.fit_bounds(df[["Latitude", "Longitude"]].values.tolist(), padding=(20, 20))
     if legend:
         _legend(fmap)
     return fmap
@@ -60,7 +76,12 @@ def full_map(df, legend=True):
 
 def nearest_map(lat, lon, nearest, start_label, radius_km=None):
     """Starting point plus nearby locations, joined with lines."""
-    fmap = folium.Map(location=[lat, lon], zoom_start=12)
+    points = [[lat, lon]] + nearest[["Latitude", "Longitude"]].values.tolist()
+    if radius_km:  # make sure the whole circle is visible
+        d = radius_km / 111.0
+        points += [[lat - d, lon - d], [lat + d, lon + d]]
+    centre, zoom = _view(points)
+    fmap = folium.Map(location=centre, zoom_start=zoom)
     folium.Marker(
         [lat, lon], tooltip=f"Start: {start_label}",
         popup=folium.Popup(f"<b>Start:</b> {start_label}", max_width=250),
@@ -76,22 +97,17 @@ def nearest_map(lat, lon, nearest, start_label, radius_km=None):
         folium.PolyLine([[lat, lon], [row["Latitude"], row["Longitude"]]],
                         weight=2, color="orange", opacity=0.7,
                         tooltip=f"{row['Distance_km']:.2f} km").add_to(fmap)
-    points = [[lat, lon]] + nearest[["Latitude", "Longitude"]].values.tolist()
-    if len(points) > 1:
-        fmap.fit_bounds(points, padding=(30, 30))
     return fmap
 
 
 def distance_map(a, b, km):
     """Two locations with a straight line between them."""
-    mid = [(a["Latitude"] + b["Latitude"]) / 2, (a["Longitude"] + b["Longitude"]) / 2]
-    fmap = folium.Map(location=mid, zoom_start=12)
+    centre, zoom = _view([[a["Latitude"], a["Longitude"]], [b["Latitude"], b["Longitude"]]])
+    fmap = folium.Map(location=centre, zoom_start=zoom)
     for row in (a, b):
         _marker(row, "purple").add_to(fmap)
     folium.PolyLine([[a["Latitude"], a["Longitude"]], [b["Latitude"], b["Longitude"]]],
                     color="purple", weight=3, tooltip=f"{km:.2f} km (straight line)").add_to(fmap)
-    fmap.fit_bounds([[a["Latitude"], a["Longitude"]], [b["Latitude"], b["Longitude"]]],
-                    padding=(40, 40))
     return fmap
 
 

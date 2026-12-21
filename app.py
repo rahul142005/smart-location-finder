@@ -68,10 +68,13 @@ st.title(APP_NAME)
 st.caption("Find colleges and universities in Ernakulam district, measure distances between them, "
            "and discover what's nearby. Distances are straight-line (Haversine) distances.")
 
-tabs = st.tabs(["🗺️ Map", "🔍 Search", "📏 Distance", "📍 Nearby", "📊 Analysis", "📁 Dataset"])
+SECTIONS = ["🗺️ Map", "🔍 Search", "📏 Distance", "📍 Nearby", "📊 Analysis", "📁 Dataset"]
+# A section switcher instead of st.tabs: only the visible section is drawn, so
+# Leaflet maps always know their size (maps drawn inside hidden tabs zoom wrongly).
+page = st.segmented_control("Section", SECTIONS, default=SECTIONS[0], label_visibility="collapsed") or SECTIONS[0]
 
 # ======================================================= MAP
-with tabs[0]:
+if page == "🗺️ Map":
     s = summary(df)
     c = st.columns(4)
     c[0].metric("Locations", s["locations"])
@@ -82,7 +85,7 @@ with tabs[0]:
     show_map(full_map(df), key="overview", height=540)
 
 # ======================================================= SEARCH
-with tabs[1]:
+if page == "🔍 Search":
     col1, col2 = st.columns([3, 1])
     keyword = col1.text_input("Search", placeholder="Type part of a name, e.g. 'rajagiri' or 'kalamassery'")
     field = col2.radio("Search in", ["Name", "Town"], horizontal=True)
@@ -102,7 +105,7 @@ with tabs[1]:
         st.info("Start typing to search. The search ignores capital letters and matches part of a word.")
 
 # ======================================================= DISTANCE
-with tabs[2]:
+if page == "📏 Distance":
     if len(label_list) < 2:
         st.info("Need at least two locations. Clear the filters in the sidebar.")
     else:
@@ -122,7 +125,7 @@ with tabs[2]:
             show_map(distance_map(a, b, d["km"]), key="distance")
 
 # ======================================================= NEARBY
-with tabs[3]:
+if page == "📍 Nearby":
     mode = st.radio("Start from", ["A college in the list", "My own coordinates", "A point I click on the map"],
                     horizontal=True)
     lat = lon = None
@@ -168,7 +171,7 @@ with tabs[3]:
             show_map(nearest_map(lat, lon, found, start_label, radius_km=radius), key="nearby")
 
 # ======================================================= ANALYSIS
-with tabs[4]:
+if page == "📊 Analysis":
     if len(df) < 2:
         st.info("Need at least two locations for the analysis.")
     else:
@@ -210,7 +213,7 @@ with tabs[4]:
                            "distance_matrix.csv", "text/csv")
 
 # ======================================================= DATASET
-with tabs[5]:
+if page == "📁 Dataset":
     st.markdown(f"**{len(df)} locations** collected from OpenStreetMap and Wikipedia, cross-checked on Google Maps.")
     st.dataframe(df, width="stretch", hide_index=True)
     c1, c2 = st.columns(2)
